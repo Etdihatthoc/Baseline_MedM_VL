@@ -2,3 +2,5 @@ __pycache__/
 notebooks/
 dev/
 scripts/
+cache_dir_hf/
+assets/

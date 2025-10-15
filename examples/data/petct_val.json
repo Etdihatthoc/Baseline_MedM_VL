@@ -1,0 +1,18 @@
+[
+  {
+    "id": "patient_235_abdomen_pelvis",
+    "image3d": [
+      "Ung thư đại tràng_trực tràng/patient_235/image/ct_abdomen_pelvis.npy"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image3d>\n**Patient Information:**\n- Clinical History: K trực tràng 2016 đã phẫu thuật, điều trị hóa chất (11/2016), di căn phổi\n- Indication for Examination: Đánh giá tổn thương tái phát\n\n**Role:** You are an expert AI assistant specializing in radiology.\n\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D CT imaging findings. Describe the imaging findings for the abdomen and pelvis region in detail. Your response must be in Vietnamese language."
+      },
+      {
+        "from": "gpt",
+        "value": "Hình ảnh bắt xạ theo đặc điểm sinh lý ở gan, lách, thượng thận và đài bể thận 2 bên. Hình ảnh nốt giảm tỉ trọng có đường kính 10 mm ở hạ phân thùy VIII và đường kính 11 mm ở hạ phân thùy VI gan, không tăng chuyển hóa FDG (không thay đổi rõ rệt so với hình ảnh PET/CT chụp 12/2018) khả năng lành tính (nang hoặc hemangioma). Hình ảnh nang thận phải có đường kính 10 mm và 28 mm, không tăng chuyển hóa FDG khả năng lành tính. Hình ảnh dày niêm mạc miệng nối trực tràng, tăng chuyển hóa FDG khu trú (SUVmax: 10; tăng về chuyển hóa so với SUVmax: 6,3 trên hình ảnh PET/CT chụp 12/2018). Hình ảnh đám dính ở trước xương cùng, không tăng chuyển hóa FDG. Hình ảnh vài hạch nhỏ dọc động tĩnh mạch chủ bụng, kích thước vài mm, không tăng chuyển hóa FDG."
+      }
+    ]
+  }
+]

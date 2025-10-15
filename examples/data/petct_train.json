@@ -1,0 +1,34 @@
+[
+  {
+    "id": "patient_235_chest",
+    "image3d": [
+      "Ung thư đại tràng_trực tràng/patient_235/image/ct_chest.npy"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image3d>\n**Patient Information:**\n- Clinical History: K trực tràng 2016 đã phẫu thuật, điều trị hóa chất (11/2016), di căn phổi\n- Indication for Examination: Đánh giá tổn thương tái phát\n\n**Role:** You are an expert AI assistant specializing in radiology.\n\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D CT imaging findings. Describe the imaging findings for the chest region in detail. Your response must be in Vietnamese language."
+      },
+      {
+        "from": "gpt",
+        "value": "Hình ảnh bắt xạ theo đặc điểm sinh lý ở tim. Không phát hiện hình ảnh tràn dịch màng phổi hai bên và tràn dịch màng tim. Hình ảnh nốt mờ dưới màng phổi có kích thước 30 x 27 mm ở góc tâm hoành bên phải, tăng chuyển hóa FDG ở ngoại vi (SUVmax: 7,3; tăng về kích thước và chuyển hóa so với kích thước 23 x 25 mm, SUVmax: 5,6) Hình ảnh vài hạch nhỏ ở cạnh khí quản đoạn thấp, tăng chuyển hóa FDG (SUVmax: 4,2; tăng về chuyển hóa so với hình ảnh PET/CT chụp 12/2018). Hình ảnh hạch rốn phổi phải có đường kính 11 mm, tăng chuyển hóa FDG (SUVmax: 5,6; mới xuất hiện so với hình ảnh PET/CT chụp 12/2018)."
+      }
+    ]
+  },
+  {
+    "id": "patient_235_head_neck",
+    "image3d": [
+      "Ung thư đại tràng_trực tràng/patient_235/image/ct_head_neck.npy"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image3d>\n**Patient Information:**\n- Clinical History: K trực tràng 2016 đã phẫu thuật, điều trị hóa chất (11/2016), di căn phổi\n- Indication for Examination: Đánh giá tổn thương tái phát\n\n**Role:** You are an expert AI assistant specializing in radiology.\n\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D CT imaging findings. Describe the imaging findings for the head and neck region in detail. Your response must be in Vietnamese language."
+      },
+      {
+        "from": "gpt",
+        "value": "Hình ảnh bắt xạ theo đặc điểm sinh lý ở não. Tăng nhẹ chuyển hóa FDG ở amydal, rìa lưỡi hai bên theo đặc điểm sinh lý. Hình ảnh vài hạch ở góc hàm hai bên, kích thước nhỏ 10 mm, không tăng chuyển hóa FDG khả năng do viêm hoặc quá sản."
+      }
+    ]
+  }
+]

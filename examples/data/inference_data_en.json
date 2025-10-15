@@ -1,0 +1,122 @@
+[
+    {
+        "id": "patient_89_report_en_01",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_02",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_03",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_04",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_05",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_06",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_07",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_08",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_09",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    },
+    {
+        "id": "patient_89_report_en_10",
+        "image3d": [
+            "/mnt/disk1/SonDinh/SonDinh/Baseline_DICE/3DSlicer/data/patient_89/ct_annotated.npy"
+        ],
+        "conversations": [
+            {
+                "from": "human",
+                "value": "<image3d>\n**Role:** You are an expert AI assistant specializing in radiology.\n**Task:** Generate a comprehensive, structured clinical report based on the provided patient information and 3D PET/CT imaging findings.\n\n**Patient Information:**\n- Clinical History: Left subclavian lymphoma with unknown cause\n- Indication for Examination: Find primary lesions\n\n**Summary of Key Findings (ROIs):**\nBased on the 3D imaging, the following regions of interest (ROIs) have been identified and analyzed. Each ROI is marked in the 3D volume with a unique identifier.\n- ROI (ID: 101) in the 'abdomen': This is a region of normal physiological uptake.\n- ROI (ID: 102) in the 'Brain': Lesion type: Cancers; Size: 5mm; SUVmax: 5.4; Further examination recommended: Brain cancer.\n- ROI (ID: 103) in the 'chest': Lesion type: Axillary nodes on the left.; Size: 11 mm; SUVmax: 11,7\n\n**Required Output Format:**\nPlease generate the report strictly following this structure:\n1.  **IMPRESSION / ASSESSMENT**: A concise synthesis and conclusion from the findings.\n2.  **FINDINGS**: Detailed descriptions based on the imaging data.\n"
+            }
+        ]
+    }
+]
